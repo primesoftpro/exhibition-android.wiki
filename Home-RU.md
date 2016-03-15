@@ -24,11 +24,11 @@
 ## Скриншоты
 
 <p align="center">
-  <img src="/screenshots/Screenshot2.png" width="200"/>
-  <img src="/screenshots/Screenshot1.png" width="200"/>
-  <img src="/screenshots/Screenshot4.png" width="200"/>
-  <img src="/screenshots/Screenshot3.png" width="400"/>
-  <img src="/screenshots/Screenshot5.png" width="400"/>
+  <img src="https://github.com/gkpromtech/exhibition-android/blob/master/screenshots/Screenshot2.png" width="200"/>
+  <img src="https://github.com/gkpromtech/exhibition-android/blob/master/screenshots/Screenshot1.png" width="200"/>
+  <img src="https://github.com/gkpromtech/exhibition-android/blob/master/screenshots/Screenshot4.png" width="200"/>
+  <img src="https://github.com/gkpromtech/exhibition-android/blob/master/screenshots/Screenshot3.png" width="400"/>
+  <img src="https://github.com/gkpromtech/exhibition-android/blob/master/screenshots/Screenshot5.png" width="400"/>
 </p>
 
 ## Инструментарий / SDK
