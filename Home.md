@@ -6,6 +6,7 @@
 
 - события и их описание
 - каталог организаций
+- карта / схема выставки
 - представители и контактные данные
 - выставочные образцы
 - категории / тематические разделы выставки
@@ -41,6 +42,7 @@
 - appcompat-v7
 - support-v13
 - [horizontallistview](https://github.com/sephiroth74/HorizontalVariableListView)
+- [TileView 2.2.5](https://github.com/moagrius/TileView)
 
 ## Использование
 
